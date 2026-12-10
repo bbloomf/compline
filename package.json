@@ -28,7 +28,7 @@
   "homepage": "https://github.com/bbloomf/compline",
   "devDependencies": {
     "cordova-android": "^15.1.0",
-    "cordova-ios": "^8.1.1",
+    "cordova-ios": "^8.2.0",
     "del": "^9.0.1",
     "gulp": "^5.0.1",
     "gulp-htmlmin": "^5.0.1",
